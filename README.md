@@ -1,4 +1,4 @@
-<h1 align="center">Prabhath Vinay Vipparthi</h1>
+<h1 align="center">Prabhath Vipparthi</h1>
 
 <p align="center">
   Data Scientist and AI Engineer<br/>
