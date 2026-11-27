@@ -3,7 +3,7 @@
 <p align="center">
   Data Scientist and AI Engineer<br/>
   NLP, embeddings, retrieval systems, and the pipelines that keep them running<br/>
-  <sub>Applied AI Engineer at Scale AI · M.S. Data Science, NJIT (GPA 3.7)</sub>
+  <sub>Applied AI Engineer at Scale AI · M.S. Data Science, NJIT </sub>
   <br/><br/>
   <a href="https://prabhathv07.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/prabhath-vipparthi-90544b225/">LinkedIn</a> ·
@@ -156,15 +156,10 @@ MLOps, infrastructure, and visualization
 
 ## Education
 
-M.S. Data Science, computational track, New Jersey Institute of Technology, Ying Wu College of Computing. GPA 3.7.
+M.S. Data Science, computational track, New Jersey Institute of Technology, Ying Wu College of Computing.
 
 ## Contact
 
 - [Portfolio](https://prabhathv07.github.io)
 - [LinkedIn](https://www.linkedin.com/in/prabhath-vipparthi-90544b225/)
-- [vipparthi.prabhathvinay23@gmail.com](mailto:vipparthi.prabhathvinay23@gmail.com)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prabhathv07&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhathv07&layout=compact&theme=dark&hide_border=true&langs_count=8" height="165"/>
-</p>
+- [prabhathvipparthi7@gmail.com](mailto:prabhathvipparthi7@gmail.com)
