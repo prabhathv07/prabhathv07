@@ -18,7 +18,7 @@
 
 ## About
 
-I have four years of experience split across two kinds of work: enterprise data science, and applied AI.
+I have four years of experience split across two kinds of work: enterprise data science, and AI/ML Engineer.
 
 The first stretch was at HCL Tech, where I built churn models, demand forecasts, and customer analytics for enterprise clients. The modeling was rarely the hard part. The hard part was turning a loose business goal into a question a model could answer, and then keeping the outputs trustworthy once other people started making decisions from them.
 
