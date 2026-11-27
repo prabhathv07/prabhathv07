@@ -30,7 +30,7 @@ The projects below are the ones I would want you to open rather than take my wor
 
 ## Experience
 
-Applied AI Engineer, Scale AI (January 2026 to present)
+AI/ML Engineer, Scale AI (January 2026 to present)
 
 Building Python, SQL, and PySpark pipelines for dataset preparation and feature engineering. Training classification models in scikit-learn and PyTorch with cross-validation and threshold tuning to improve minority-class detection. Using Hugging Face transformers and embeddings for text classification and semantic evaluation, and implementing embedding-based retrieval workflows behind Python REST APIs for similarity search and LLM evaluation. Deployment and monitoring run through MLflow, Docker, Kubernetes, Azure, and Databricks, with tracking for model quality, data drift, and latency.
 
