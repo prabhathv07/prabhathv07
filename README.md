@@ -1,7 +1,7 @@
 <h1 align="center">Prabhath Vinay Vipparthi</h1>
 
 <p align="center">
-  <strong>AI/ML Engineer and Data Scientist</strong><br/>
+  <strong>AI/ML Engineer | Data Scientist | Generative AI &amp; LLMs</strong><br/>
   NLP, embeddings, retrieval systems, and the pipelines that keep them running<br/>
   <sub>AI/ML Engineer at Scale AI · M.S. Data Science, NJIT</sub>
   <br/><br/>
@@ -29,7 +29,7 @@ My work moves between traditional statistical modeling and newer AI engineering 
 
 **AI/ML Engineer, Scale AI** (January 2026 to present)
 
-Python, SQL, and PySpark pipelines for dataset preparation and feature engineering, including automated validation that processed 150K+ records and cut manual preparation time by 30%. Classification models in scikit-learn and PyTorch with cross-validation and threshold tuning to improve minority-class detection. Hugging Face transformers and embeddings for text classification and semantic evaluation, and embedding-based retrieval behind Python REST APIs for similarity search and LLM evaluation. Deployment and monitoring through MLflow, Docker, Kubernetes, Azure, and Databricks, tracking model quality, data drift, and latency.
+Python, SQL, and PySpark pipelines for dataset preparation and feature engineering, including automated validation that processed 150K+ records and cut manual preparation time by 30%. Classification models in scikit-learn and PyTorch with cross-validation and threshold tuning to improve minority-class detection. Hugging Face transformers and embeddings for text classification and semantic evaluation, and embedding-based retrieval behind Python REST APIs for similarity search and LLM evaluation. LLM and model variants evaluated with A/B testing, LLM-as-a-judge scoring via the OpenAI API, and LangSmith tracing across quality, latency, and cost. Deployment and monitoring through MLflow, Docker, Kubernetes, Azure, Databricks, and Vertex AI, tracking model quality, data drift, and latency; PySpark optimization cut recurring processing time by 28%, and streaming ingestion was prototyped with Apache Kafka and Spark Streaming.
 
 **Data Scientist, HCLTech** (June 2021 to July 2024)
 
@@ -81,19 +81,35 @@ Three MapReduce jobs on a 4-node AWS EC2 Hadoop cluster, processing 2 GB of OHLC
 
 ## Tech stack
 
-**Languages and core:** Python · SQL · Java · TypeScript · pandas · NumPy
+**Programming and data:** Python · SQL · Java · TypeScript · PySpark · pandas · NumPy · SciPy
 
-**NLP, LLMs, and applied AI:** PyTorch · Transformers · spaCy · vLLM · RAG · pgvector · Google GenAI
+**Machine learning and deep learning:** PyTorch · TensorFlow · scikit-learn · XGBoost · Logistic Regression · Random Forest · Gradient Boosting · Feature Engineering · Cross-Validation · Precision/Recall · ROC-AUC · Threshold Tuning
 
-**ML and statistics:** scikit-learn · TensorFlow · statsmodels · SciPy
+**Statistics and experimentation:** Statistical Modeling · Hypothesis Testing · A/B Testing · Forecasting · Exploratory Data Analysis
 
-**Data engineering:** PySpark · Databricks · dbt · Airflow · DuckDB · Hadoop
+**NLP:** Transformers · Hugging Face · spaCy · Text Classification · Embeddings · Semantic Search · Fine-Tuning · PEFT / LoRA
 
-**MLOps, infrastructure, and visualization:** MLflow · Docker · Kubernetes · Azure · AWS · FastAPI · PostgreSQL · GitHub Actions · Power BI · Streamlit
+**Generative AI and LLMs:** RAG · Vector Search · Prompt Engineering · LLM Evaluation · LLM-as-a-Judge · LangChain · LangSmith · OpenAI API · Azure OpenAI · Google Gemini API · vLLM
+
+**Big data and data engineering:** Apache Spark · Spark Streaming · Apache Kafka · Apache Flink · Delta Lake · Databricks · Medallion Architecture · DuckDB · Apache Airflow · dbt · ETL / ELT · Data Quality Validation
+
+**MLOps and deployment:** MLflow · Model Serving · Model Monitoring · Data Drift Detection · Docker · Kubernetes · CI/CD · GitHub Actions · Git
+
+**Cloud:** Vertex AI (Google Cloud) · Microsoft Azure · Azure AI Search · AWS · AWS SageMaker · Amazon S3
+
+**APIs, databases, and visualization:** FastAPI · Pydantic · REST APIs · PostgreSQL · pgvector · SQLite · SQLAlchemy · React · Power BI · Tableau · Streamlit
 
 ## Education
 
 M.S. Data Science, Computational Track, New Jersey Institute of Technology, Ying Wu College of Computing. Graduated May 2026, GPA 3.7/4.0.
+
+## Certifications
+
+- AI Fluency for Builders — Anthropic Education
+- Introduction to Agent Skills — Anthropic Education
+- AI Fluency: Framework & Foundations — Anthropic Education
+- Supervised Machine Learning: Regression & Classification — Coursera
+- Google Cloud Network Engineer Professional Certificate — Coursera
 
 ## Contact
 
