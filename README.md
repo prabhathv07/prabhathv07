@@ -1,13 +1,13 @@
-<h1 align="center">Prabhath Vipparthi</h1>
+<h1 align="center">Prabhath Vinay Vipparthi</h1>
 
 <p align="center">
-  Data Scientist and AI Engineer<br/>
+  AI/ML Engineer and Data Scientist<br/>
   NLP, embeddings, retrieval systems, and the pipelines that keep them running<br/>
-  <sub>Applied AI Engineer at Scale AI · M.S. Data Science, NJIT </sub>
+  <sub>AI/ML Engineer at Scale AI · M.S. Data Science, NJIT</sub>
   <br/><br/>
   <a href="https://prabhathv07.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/prabhath-vipparthi-90544b225/">LinkedIn</a> ·
-  <a href="mailto:vipparthi.prabhathvinay23@gmail.com">Email</a>
+  <a href="mailto:prabhathvipparthi7@gmail.com">Email</a>
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 
 ## About
 
-I have four years of experience split across two kinds of work: enterprise data science, and AI/ML Engineer.
+I have four years of experience building machine learning and AI systems for production use.
 
-The first stretch was at HCL Tech, where I built churn models, demand forecasts, and customer analytics for enterprise clients. The modeling was rarely the hard part. The hard part was turning a loose business goal into a question a model could answer, and then keeping the outputs trustworthy once other people started making decisions from them.
+The first stretch was at HCLTech, where I built churn models, demand forecasts, and customer analytics for enterprise clients. The modeling was rarely the hard part. The hard part was turning a loose business goal into a question a model could answer, and then keeping the outputs trustworthy once other people started making decisions from them.
 
 After that I did my master's in data science at NJIT and moved toward NLP, embeddings, and retrieval. That is the work I do now at Scale AI, where I prepare training and evaluation datasets, engineer features, evaluate classification and language models, and support deployment and monitoring for ML and AI pipelines in production.
 
@@ -32,11 +32,11 @@ The projects below are the ones I would want you to open rather than take my wor
 
 AI/ML Engineer, Scale AI (January 2026 to present)
 
-Building Python, SQL, and PySpark pipelines for dataset preparation and feature engineering. Training classification models in scikit-learn and PyTorch with cross-validation and threshold tuning to improve minority-class detection. Using Hugging Face transformers and embeddings for text classification and semantic evaluation, and implementing embedding-based retrieval workflows behind Python REST APIs for similarity search and LLM evaluation. Deployment and monitoring run through MLflow, Docker, Kubernetes, Azure, and Databricks, with tracking for model quality, data drift, and latency.
+Building Python, SQL, and PySpark pipelines for dataset preparation and feature engineering, including automated validation that processed 150K+ records and cut manual preparation time by 30%. Training classification models in scikit-learn and PyTorch with cross-validation and threshold tuning to improve minority-class detection. Using Hugging Face transformers and embeddings for text classification and semantic evaluation, and implementing embedding-based retrieval workflows behind Python REST APIs for similarity search and LLM evaluation. Deployment and monitoring run through MLflow, Docker, Kubernetes, Azure, and Databricks, with tracking for model quality, data drift, and latency.
 
-Data Scientist, HCL Tech (June 2021 to July 2024)
+Data Scientist, HCLTech (June 2021 to July 2024)
 
-Churn and demand forecasting for enterprise clients. Engineered 30 or more customer-level features covering purchase frequency, recency, transaction value, and engagement, then compared logistic regression, random forest, and gradient boosting under cross-validation and ROC-AUC, which improved recall on high-risk customers by 18 percent. Forecasting models cut error by roughly 15 percent. Recurring workflows ran on Airflow, AWS, and MLflow, with Tableau dashboards for the business side.
+Churn and demand forecasting for enterprise clients. Engineered 30 or more customer-level features covering purchase frequency, recency, transaction value, and engagement, then compared logistic regression, random forest, and gradient boosting under cross-validation and ROC-AUC, which improved recall on high-risk customers by 18 percent. Forecasting models cut error by roughly 15 percent. Processed 250K+ transaction records with PySpark and Databricks, cutting recurring analytical batch runtime by 35%. Recurring workflows ran on Airflow, AWS, and MLflow, with Tableau dashboards for the business side.
 
 ## Projects
 
@@ -156,7 +156,7 @@ MLOps, infrastructure, and visualization
 
 ## Education
 
-M.S. Data Science, computational track, New Jersey Institute of Technology, Ying Wu College of Computing.
+M.S. Data Science, Computational Track, New Jersey Institute of Technology, Ying Wu College of Computing. Graduated May 2026, GPA 3.7/4.0.
 
 ## Contact
 
