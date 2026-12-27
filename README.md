@@ -41,9 +41,9 @@ Churn and demand forecasting for enterprise clients. Engineered 30+ customer-lev
 
 [![CI](https://github.com/prabhathv07/finsight/actions/workflows/ci.yml/badge.svg)](https://github.com/prabhathv07/finsight/actions/workflows/ci.yml)
 
-Runs on weekday mornings and is [live here](https://finsight-api-7ghk.onrender.com). It pulls about 130 symbols, computes RSI-14 and moving averages, sends a structured summary to Gemini 2.5 Flash, and emails confirmed subscribers. Each briefing is embedded into pgvector, and the token-gated `POST /ask` endpoint answers plain-English questions over the archive with inline date citations. I also added read-only MCP tools and an offline retrieval-evaluation fixture with 36 chunks and 28 queries to check ranking quality; those are sample-fixture results, not a production benchmark. LLM calls are logged with input, output, model, latency, and status. The project has 135 tests.
+Runs on weekday mornings and is [live here](https://finsight-api-7ghk.onrender.com). It pulls about 130 symbols, computes RSI-14 and moving averages, sends a structured summary to Gemini 2.5 Flash, and emails confirmed subscribers. Each briefing is embedded into pgvector, and the token-gated `POST /ask` endpoint answers plain-English questions over the archive with inline date citations. I also added read-only MCP tools and an offline retrieval-evaluation fixture with 36 chunks and 28 queries to check ranking quality; those are sample-fixture results, not a production benchmark. LLM calls are logged with input, output, model, latency, and status. I also added a LangChain integration (custom retriever, structured tools, and a structured answer chain with citation validation) and Kubernetes Kustomize manifests with probes, resource limits, and ConfigMap/Secret wiring; the manifests are validated, not a live-cluster production deployment. The project has 146 tests.
 
-`FastAPI` `PostgreSQL` `pgvector` `Gemini` `RAG` `MCP` `SQLAlchemy` `Docker` `GitHub Actions`
+`FastAPI` `PostgreSQL` `pgvector` `Gemini` `RAG` `LangChain` `MCP` `Kubernetes` `SQLAlchemy` `Docker` `GitHub Actions`
 
 ### [AI-assisted digital badge classification](https://github.com/prabhathv07/AI_Digital_Badge_Classification)
 
@@ -55,15 +55,15 @@ My NJIT graduate capstone: an explainable prototype for classifying digital badg
 
 [![CI](https://github.com/prabhathv07/nyc-taxi-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/prabhathv07/nyc-taxi-pipeline/actions/workflows/ci.yml)
 
-Bronze, silver, and gold pipeline over NYC TLC yellow taxi trips. The Snowflake stage/COPY and SQL silver layers reconciled 5,972,150 bronze rows, 5,443,386 silver rows, and $149.1M in revenue. The dbt gold marts include 30 data tests, and the Snowflake build passed 39 checks twice. The project also includes a daily Airflow DAG and a Streamlit dashboard.
+Bronze, silver, and gold pipeline over NYC TLC yellow taxi trips. The Snowflake stage/COPY and SQL silver layers reconciled 5,972,150 bronze rows, 5,443,386 silver rows, and $149.1M in revenue. The dbt gold marts include 30 data tests, and the Snowflake build passed 39 checks twice. I also added a streaming layer: an idempotent Kafka replay producer with a versioned event schema, Flink event-time demand windows with watermarks and late-data handling, and Spark Structured Streaming micro-batch data-quality reconciliation with checkpointing and deduplication, covered by 13 offline tests and a smoke fixture; the live Kafka/Flink/Spark stack has not been run yet. The project also includes a daily Airflow DAG and a Streamlit dashboard.
 
-`PySpark` `Snowflake` `dbt` `DuckDB` `Airflow` `Streamlit` `Docker` `GitHub Actions`
+`PySpark` `Snowflake` `dbt` `Apache Kafka` `Apache Flink` `Spark Structured Streaming` `DuckDB` `Airflow` `Streamlit` `Docker` `GitHub Actions`
 
 ### [StarCoder2 self-alignment pipeline](https://github.com/prabhathv07/StarCoder2-Self-Alignment-Pipeline)
 
-Adaptation of the self-instruct method to TypeScript: streams source files from The Stack v2, extracts functions with tree-sitter, filters seed examples through automated validation, generates instruction-response pairs with StarCoder2-3B through vLLM, and drops low-confidence outputs with an LLM-as-a-judge stage.
+Adaptation of the self-instruct method to TypeScript: streams source files from The Stack v2, extracts functions with tree-sitter, filters seed examples through automated validation, generates instruction-response pairs with StarCoder2-3B through vLLM, and drops low-confidence outputs with an LLM-as-a-judge stage. I also added a PEFT/LoRA fine-tuning stage (Transformers + PEFT) with prompt-masked instruction formatting and held-out loss/perplexity evaluation; in a small CPU smoke run on DistilGPT2, held-out perplexity improved from 31.84 to 19.90 with 0.49% trainable parameters. That smoke run proves the training loop at small scale; StarCoder2 itself has not been fine-tuned yet.
 
-`Python` `vLLM` `StarCoder2` `Hugging Face` `PyTorch` `tree-sitter`
+`Python` `vLLM` `StarCoder2` `Hugging Face` `PyTorch` `PEFT / LoRA` `Fine-Tuning` `tree-sitter`
 
 ### [Olist SQL analysis and A/B experiment](https://github.com/prabhathv07/olist-sql-experimentation)
 
@@ -73,21 +73,25 @@ Hypothesis test on 96,096 real Olist customers: do customers who first pay by cr
 
 `Python` `DuckDB` `SQL` `statsmodels` `SciPy` `pandas`
 
-## Tech stack
+## Technical stack
+
+Tools across professional work and projects. Tools added through the projects above are project experience, not professional or production experience.
 
 **Programming and data:** Python · SQL · TypeScript · PySpark · pandas · NumPy · SciPy
 
-**Machine learning:** PyTorch · scikit-learn · Logistic Regression · Random Forest · Gradient Boosting · Feature Engineering · Cross-Validation · Precision/Recall · ROC-AUC · Threshold Tuning
+**Machine learning:** PyTorch · TensorFlow · scikit-learn · XGBoost · Logistic Regression · Random Forest · Gradient Boosting · Feature Engineering · Cross-Validation · Precision/Recall · ROC-AUC · Threshold Tuning
 
 **Statistics and experimentation:** Statistical Modeling · Hypothesis Testing · A/B Testing · Forecasting · Exploratory Data Analysis
 
-**NLP:** Transformers · Hugging Face · Text Classification · Embeddings · Semantic Search
+**NLP:** Transformers · Hugging Face · spaCy · Text Classification · Embeddings · Semantic Search
 
-**Generative AI and LLMs:** RAG · Vector Search · Prompt Engineering · LLM Evaluation · LLM-as-a-Judge · LangSmith · OpenAI API · Google Gemini API · vLLM
+**Generative AI and LLMs:** RAG · Vector Search · LangChain · PEFT / LoRA · Fine-Tuning · Prompt Engineering · LLM Evaluation · LLM-as-a-Judge · LangSmith · OpenAI API · Google Gemini API · vLLM
 
-**Data engineering:** Apache Spark · Delta Lake · Databricks · Snowflake · Medallion Architecture · DuckDB · Apache Airflow · dbt · ETL / ELT · Data Quality Validation
+**Data engineering:** Apache Spark · Spark Streaming · Apache Kafka · Apache Flink · Delta Lake · Databricks · Snowflake · Medallion Architecture · DuckDB · Apache Airflow · dbt · ETL / ELT · Data Quality Validation
 
-**Deployment and monitoring:** MLflow · Model Monitoring · Data Drift Detection · Docker · CI/CD · GitHub Actions · Git
+**Deployment and monitoring:** MLflow · Model Monitoring · Data Drift Detection · Docker · Kubernetes · CI/CD · GitHub Actions · Git
+
+**Reporting:** Power BI · Tableau
 
 **Cloud:** Vertex AI (Google Cloud) · Microsoft Azure · AWS
 
